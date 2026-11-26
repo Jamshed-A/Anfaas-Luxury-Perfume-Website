@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="product-title">Product Details | Anfaas</title>
+    <meta name="description" id="product-description" content="Luxury perfume details and fragrance notes">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/brand/logo.svg">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>ANFAAS</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="products.html" class="nav-link active">Collection</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <a href="#" class="nav-icon" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </a>
+                    <a href="#" class="nav-icon" aria-label="Cart">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <nav aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Collection</a></li>
+                    <li id="current-product-name">Product Name</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-detail-content">
+                <div class="product-images">
+                    <div class="main-image luxury-float">
+                        <img id="main-product-image" src="" alt="" loading="lazy">
+                    </div>
+                    <div class="thumbnail-gallery">
+                        <!-- Thumbnails will be populated dynamically -->
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h1 id="product-name">Product Name</h1>
+                    <div class="product-meta">
+                        <span id="product-price" class="price">$0.00</span>
+                        <div class="rating">
+                            <span>⭐⭐⭐⭐⭐</span>
+                            <span>(4.8)</span>
+                        </div>
+                    </div>
+
+                    <p id="product-description-text" class="product-description"></p>
+
+                    <div class="fragrance-profile">
+                        <h3>The Art of Fragrance</h3>
+                        <div class="notes-grid">
+                            <div class="note-category">
+                                <h4>Top Notes</h4>
+                                <p id="top-notes">Bergamot, Lemon, Pink Pepper</p>
+                            </div>
+                            <div class="note-category">
+                                <h4>Heart Notes</h4>
+                                <p id="middle-notes">Rose, Jasmine, Lavender</p>
+                            </div>
+                            <div class="note-category">
+                                <h4>Base Notes</h4>
+                                <p id="base-notes">Vanilla, Musk, Sandalwood</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-specs">
+                        <div class="spec-item">
+                            <strong>Longevity:</strong>
+                            <span id="lasting-hours">8 hours</span>
+                        </div>
+                        <div class="spec-item">
+                            <strong>Concentration:</strong>
+                            <span>Eau de Parfum</span>
+                        </div>
+                        <div class="spec-item">
+                            <strong>Select Size:</strong>
+                            <div class="size-options" id="size-options">
+                                <!-- Size options will be populated dynamically -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" id="add-to-cart">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="9" cy="21" r="1"></circle>
+                                <circle cx="20" cy="21" r="1"></circle>
+                                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                            </svg>
+                            Add to Cart
+                        </button>
+                        <button class="wishlist-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                            Wishlist
+                        </button>
+                    </div>
+
+                    <div class="delivery-info">
+                        <h4>Delivery Information</h4>
+                        <ul>
+                            <li>Free shipping on orders over $150</li>
+                            <li>Next day delivery available</li>
+                            <li>Gift wrapping available</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2>You May Also Like</h2>
+            <div class="products-grid" id="related-products">
+                <!-- Related products will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ANFAAS</h3>
+                    <p>Crafting exceptional fragrances since 1985</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Collection</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>hello@anfaas.com</p>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Anfaas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+    <script>
+        // Load product detail based on URL parameter
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = urlParams.get('id');
+
+            if (productId) {
+                const product = getProductById(productId);
+
+                if (product) {
+                    // Update page content
+                    document.getElementById('product-title').textContent = `${product.name} | Anfaas`;
+                    document.getElementById('product-description').content = `Discover ${product.name} - ${product.description}`;
+                    document.getElementById('current-product-name').textContent = product.name;
+
+                    document.getElementById('main-product-image').src = product.image;
+                    document.getElementById('main-product-image').alt = product.alt;
+                    document.getElementById('product-name').textContent = product.name;
+                    document.getElementById('product-price').textContent = `$${product.price.toFixed(2)}`;
+                    document.getElementById('product-description-text').textContent = product.description;
+
+                    // Update fragrance notes
+                    document.getElementById('top-notes').textContent = product.notes.top || 'Not specified';
+                    document.getElementById('middle-notes').textContent = product.notes.middle || 'Not specified';
+                    document.getElementById('base-notes').textContent = product.notes.base || 'Not specified';
+
+                    // Update lasting hours
+                    document.getElementById('lasting-hours').textContent = `${product.lastingHours} hours`;
+
+                    // Update size options
+                    const sizeOptionsDiv = document.getElementById('size-options');
+                    sizeOptionsDiv.innerHTML = '';
+                    product.sizes.forEach(size => {
+                        const sizeBtn = document.createElement('button');
+                        sizeBtn.className = 'size-option';
+                        sizeBtn.textContent = size;
+                        sizeBtn.onclick = () => {
+                            // Remove active class from all buttons
+                            document.querySelectorAll('.size-option').forEach(btn => {
+                                btn.classList.remove('active');
+                            });
+                            // Add active class to clicked button
+                            sizeBtn.classList.add('active');
+                        };
+                        sizeOptionsDiv.appendChild(sizeBtn);
+                    });
+
+                    // Set first size as active
+                    if (sizeOptionsDiv.firstChild) {
+                        sizeOptionsDiv.firstChild.classList.add('active');
+                    }
+
+                    // Load related products
+                    const relatedProducts = getRelatedProducts(productId, product.category);
+                    const relatedGrid = document.getElementById('related-products');
+                    if (relatedGrid) {
+                        renderProducts(relatedProducts, relatedGrid);
+                    }
+
+                    // Add to cart functionality
+                    document.getElementById('add-to-cart').addEventListener('click', function() {
+                        addToCart(product);
+                        this.textContent = 'Added to Cart!';
+                        setTimeout(() => {
+                            this.innerHTML = `
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="9" cy="21" r="1"></circle>
+                                    <circle cx="20" cy="21" r="1"></circle>
+                                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                </svg>
+                                Add to Cart
+                            `;
+                        }, 2000);
+                    });
+                } else {
+                    // Product not found
+                    document.querySelector('.product-detail-content').innerHTML = `
+                        <div class="error-message">
+                            <h2>Product Not Found</h2>
+                            <p>The product you're looking for doesn't exist.</p>
+                            <a href="products.html" class="cta-button">Back to Collection</a>
+                        </div>
+                    `;
+                }
+            } else {
+                // No product ID provided
+                document.querySelector('.product-detail-content').innerHTML = `
+                    <div class="error-message">
+                        <h2>Invalid Request</h2>
+                        <p>Please select a product from our collection.</p>
+                        <a href="products.html" class="cta-button">Browse Collection</a>
+                    </div>
+                `;
+            }
+        });
+    </script>
+</body>
+</html>

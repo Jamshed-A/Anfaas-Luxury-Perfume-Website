@@ -1,0 +1,33 @@
+{
+  "name": "anfaas",
+  "version": "1.0.0",
+  "description": "Luxury perfume brand website for Anfaas with elegant design and premium features",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve .",
+    "build": "echo 'Build completed'",
+    "preview": "npx serve dist"
+  },
+  "keywords": [
+    "perfume",
+    "luxury",
+    "ecommerce",
+    "fashion",
+    "beauty",
+    "anfaas"
+  ],
+  "author": "Anfaas",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/anfaas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/anfaas/issues"
+  },
+  "homepage": "https://github.com/yourusername/anfaas#readme"
+}

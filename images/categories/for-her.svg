@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="pinkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB6C1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5E6D3;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4AF37;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5E6D3;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="300" height="300" fill="url(#pinkGradient)" />
+
+  <!-- Perfume bottle -->
+  <g transform="translate(150, 150)">
+    <rect x="-25" y="-80" width="50" height="60" rx="12" fill="white" stroke="#D4AF37" stroke-width="3" opacity="0.9"/>
+    <rect x="-20" y="-95" width="40" height="15" rx="6" fill="#D4AF37"/>
+    <ellipse cx="0" cy="40" rx="40" ry="15" fill="#D4AF37" opacity="0.7"/>
+    <ellipse cx="0" cy="0" rx="35" ry="50" fill="white" opacity="0.6"/>
+
+    <!-- Decorative elements -->
+    <circle cx="-15" cy="-30" r="5" fill="#D4AF37" opacity="0.6"/>
+    <circle cx="15" cy="-30" r="5" fill="#D4AF37" opacity="0.6"/>
+    <circle cx="0" cy="-50" r="7" fill="#D4AF37" opacity="0.5"/>
+  </g>
+
+  <!-- Category text -->
+  <text x="150" y="250" text-anchor="middle" font-family="serif" font-size="20" fill="#D4AF37" font-weight="bold">For Her</text>
+</svg>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Collection | Anfaas</title>
+    <meta name="description" content="Browse our exquisite collection of luxury perfumes. Handcrafted with rare ingredients and timeless elegance.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/brand/logo.svg">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>ANFAAS</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="products.html" class="nav-link active">Collection</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <a href="#" class="nav-icon" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </a>
+                    <a href="#" class="nav-icon" aria-label="Cart">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Collection</h1>
+            <p>Discover our range of meticulously crafted luxury fragrances</p>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters">
+                <h3>Filter By</h3>
+                <div class="filter-group">
+                    <label>Category</label>
+                    <select id="category-filter">
+                        <option value="">All Categories</option>
+                        <option value="for-him">For Him</option>
+                        <option value="for-her">For Her</option>
+                        <option value="unisex">Unisex</option>
+                        <option value="oud">Oud</option>
+                        <option value="floral">Floral</option>
+                        <option value="fresh">Fresh</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Price Range</label>
+                    <select id="price-filter">
+                        <option value="">All Prices</option>
+                        <option value="low">Under $100</option>
+                        <option value="medium">$100 - $200</option>
+                        <option value="high">Over $200</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-page">
+        <div class="container">
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded dynamically -->
+            </div>
+            <div class="no-products" id="no-products" style="display: none;">
+                <p>No products found matching your criteria.</p>
+            </div>
+            <div class="collection-banner">
+                <div class="banner-content">
+                    <h2>Signature Collection</h2>
+                    <p>Discover our most cherished fragrances</p>
+                    <a href="#" class="cta-button">Explore Collection</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ANFAAS</h3>
+                    <p>Crafting exceptional fragrances since 1985</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Collection</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>hello@anfaas.com</p>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Anfaas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+    <script>
+        // Load products with filtering
+        document.addEventListener('DOMContentLoaded', function() {
+            const productsGrid = document.getElementById('products-grid');
+            const noProducts = document.getElementById('no-products');
+            const categoryFilter = document.getElementById('category-filter');
+            const priceFilter = document.getElementById('price-filter');
+
+            function loadProducts() {
+                let products = getProducts();
+
+                // Apply category filter
+                if (categoryFilter.value) {
+                    products = products.filter(product => product.category === categoryFilter.value);
+                }
+
+                // Apply price filter
+                if (priceFilter.value) {
+                    products = products.filter(product => {
+                        if (priceFilter.value === 'low') return product.price < 100;
+                        if (priceFilter.value === 'medium') return product.price >= 100 && product.price <= 200;
+                        if (priceFilter.value === 'high') return product.price > 200;
+                    });
+                }
+
+                if (products.length === 0) {
+                    productsGrid.style.display = 'none';
+                    noProducts.style.display = 'block';
+                } else {
+                    productsGrid.style.display = 'grid';
+                    noProducts.style.display = 'none';
+                    renderProducts(products, productsGrid);
+                }
+            }
+
+            // Initial load
+            loadProducts();
+
+            // Event listeners for filters
+            categoryFilter.addEventListener('change', loadProducts);
+            priceFilter.addEventListener('change', loadProducts);
+        });
+    </script>
+</body>
+</html>
